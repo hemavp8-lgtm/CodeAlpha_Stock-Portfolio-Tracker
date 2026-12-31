@@ -1,0 +1,7 @@
+Expected investment report
+Stock	Price	Quantity	Investment
+AAPL	$180	5	$900
+TSLA	$250	2	$500
+GOOGL	$140	3	$420
+Total		10	$1,820
+$1,820
